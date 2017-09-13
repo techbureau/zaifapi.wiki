@@ -9,6 +9,6 @@
 * [[ZaifTradeApi|ZaifTradeApi]]
 * [[ZaifLeverageTradeApi|ZaifLeverageTradeApi]]
 
-## official docs
+## Official Docs
 
 **[ZaifAPI公式ドキュメント](http://techbureau-api-document.readthedocs.io/ja/latest/index.html)**
