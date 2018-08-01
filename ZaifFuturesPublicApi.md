@@ -39,3 +39,6 @@ zaif.trades(group_id=3, currency_pair='btc_jpy')
 
 先物取引の情報を取得します。
 
+### swap_history
+
+確定したスワップポイントの履歴を取得します。
